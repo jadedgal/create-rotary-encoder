@@ -1,4 +1,4 @@
-package com.jadedgal.rotaryencoder;
+package com.jadedgal.createrotaryencoder;
 
 import java.util.List;
 
