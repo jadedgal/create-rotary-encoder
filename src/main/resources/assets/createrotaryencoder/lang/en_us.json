@@ -1,0 +1,13 @@
+{
+  "itemGroup.createrotaryencoder": "Example Mod Tab",
+  "block.createrotaryencoder.example_block": "Example Block",
+  "item.createrotaryencoder.example_item": "Example Item",
+
+  "createrotaryencoder.configuration.title": "createrotaryencoder Configs",
+  "createrotaryencoder.configuration.section.createrotaryencoder.common.toml": "createrotaryencoder Configs",
+  "createrotaryencoder.configuration.section.createrotaryencoder.common.toml.title": "createrotaryencoder Configs",
+  "createrotaryencoder.configuration.items": "Item List",
+  "createrotaryencoder.configuration.logDirtBlock": "Log Dirt Block",
+  "createrotaryencoder.configuration.magicNumberIntroduction": "Magic Number Text",
+  "createrotaryencoder.configuration.magicNumber": "Magic Number"
+}
