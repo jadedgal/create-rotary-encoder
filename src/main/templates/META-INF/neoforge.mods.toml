@@ -35,19 +35,24 @@ Example mod description.
 #[[accessTransformers]]
 #file="META-INF/accesstransformer.cfg"
 
-[[dependencies.${mod_id}]] #optional
+[[dependencies.${createrotaryencoder}]] #optional
     modId="neoforge" #mandatory
     type="required" #mandatory
     versionRange="[${neo_version},)" #mandatory
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.${mod_id}]]
+[[dependencies.${createrotaryencoder}]]
     modId="minecraft"
     type="required"
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
-
+[[dependencies.${createrotaryencoder}]]
+modId="create"
+type="required"
+versionRange="[6.0.10,6.1.0)"
+ordering="NONE"
+side="BOTH"
 #[features.${mod_id}]
 #openGLVersion="[3.2,)"

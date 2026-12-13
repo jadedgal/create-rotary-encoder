@@ -1,4 +1,4 @@
-package com.jadedgal.examplemod;
+package com.jadedgal.rotaryencoder;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
